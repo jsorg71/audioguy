@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Audioguy Client</string>
+    <string name="notification_channel_name">Audio Stream</string>
+    <string name="notification_channel_description">Active full-duplex TCP PCM audio connection</string>
+    <string name="notification_title_connecting">Audioguy Client — Connecting…</string>
+    <string name="notification_title_connected">Audioguy Client — Connected</string>
+    <string name="notification_action_disconnect">Disconnect</string>
+</resources>

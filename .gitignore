@@ -1,0 +1,11 @@
+# C build outputs
+*.o
+/server/audioguy
+/client/audioguy-client
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+*~
+*.swp
